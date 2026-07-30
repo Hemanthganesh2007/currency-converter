@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css">
+</head>
+<body>
+    <div class="full">
+     <div class="heading box"><h2>Currency Converter</h2></div>
+      <div class="form box">
+        <label for="amount">Amount:</label>
+        <input type="number" id="amount" placeholder="Enter amount" value="1">
+    </div>
+   <div class="container">
+    <div class="from">
+        <img src="https://flagsapi.com/US/flat/64.png"  id="fromflag">
+        <select name="fromcurr" class="dropdown">
+            
+        </select>
+    </div>
+    <div class="icon"><i class="fa-solid fa-arrow-right-arrow-left"></i></div>
+     <div class="to">
+        <img src="https://flagsapi.com/IN/flat/64.png"  id="toflag">
+        <select name="tocurr" class="dropdown">
+        
+        </select>
+    </div>
+</div>
+<div class="button box">
+        <button id="convert">Convert</button>
+    </div>
+    <div class="msg box">1 USD = 95.53 INR</div> </div>
+    <script src="script.js"></script>
+    
+</body>
+</html>
